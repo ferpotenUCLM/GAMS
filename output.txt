@@ -1,0 +1,6 @@
+resultados modelo pece
+f.o. beneficio =     66400.00
+valores de variables de gestion:
+x('A')=      120.00
+x('B')=        0.00
+x('C')=       40.00
